@@ -12,6 +12,11 @@ to install the scripts and how to use them.
 
 ## Scripts
 
+Here is a list with all the current scripts and how to use them:
+- [Export Layers](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Layers)
+- [Export Slices](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Slices)
+- [Export Combinations](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Combinations)
+
 Even if some options may look complicated, they are all set in a default value
 so that they work straight away. If you're looking for more advanced and
 specific ways of export, take a look at them.  
@@ -20,8 +25,3 @@ specific ways of export, take a look at them.
 may mark the sprite as unsaved after executing. **NO** changes are made to the
 sprite if it's not indicated by the script description. However, some of the
 trickery involved causes the sprite to appear as modified.
-
-Here is a list with all the current scripts:
-- [Export Layers](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Layers)
-- [Export Slices](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Slices)
-- [Export Combinations](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Combinations)
