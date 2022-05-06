@@ -20,3 +20,5 @@ specific ways of export, take a look at them.
 may mark the sprite as unsaved after executing. **NO** changes are made to the
 sprite if it's not indicated by the script description. However, some of the
 trickery involved causes the sprite to appear as modified.
+
+* [Export Layers](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Layers)
