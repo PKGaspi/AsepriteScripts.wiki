@@ -1,12 +1,12 @@
 An easy and fast way of exporting every layer of a sprite into individual sprites.
 
-## Usage:
+## Usage
 
 Have your sprite with multiple layers you want to be exported individually.
 Execute the script and your layers will export in separate files. Hidden
 layers are also exported.
 
-## Options:
+## Options
 
 - *Output directory*: The folder where to export. Note that you will specify a
   file, not a folder. This is because Aseprite's API doesn't support folder
@@ -22,9 +22,9 @@ layers are also exported.
 - *Save sprite*: If checked, the full sprite will be saved in the output
   directory.
 
-## Examples:
-With default options:
+## Examples
 
+With default options:
 - A layer with name `layer1` will be exported as `layer1.png`.
 - A layer with name `layer2` inside a group with name `group1` will be exported
   as `group1/layer2.png`.
