@@ -24,3 +24,4 @@ trickery involved causes the sprite to appear as modified.
 Here is a list with all the current scripts:
 - [Export Layers](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Layers)
 - [Export Slices](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Slices)
+- [Export Combinations](https://github.com/PKGaspi/AsepriteScripts/wiki/Export-Combinations)
