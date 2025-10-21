@@ -11,7 +11,7 @@ layers are also exported. Reference layers are skipped and not exported.
 - *Output directory*: The folder where to export. Note that you will specify a
   file, not a folder. This is because Aseprite's API doesn't support folder
   selection.
-- *File name*: The name of every exported file. The possible formatters are:
+- *File name*: The name of every exported file. Supports the following formatter placeholders:
 	- `{spritename}`: The name of the sprite to export.
 	- `{layername}`: The name of the layer.
 	- `{layergroups}`: The groups the layer is into.
