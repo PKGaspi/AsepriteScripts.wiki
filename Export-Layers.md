@@ -4,7 +4,7 @@ An easy and fast way of exporting every layer of a sprite into individual sprite
 
 Have your sprite with multiple layers you want to be exported individually.
 Execute the script and your layers will export in separate files. Hidden
-layers are also exported.
+layers are also exported. Reference layers are skipped and not exported.
 
 ## Options
 
